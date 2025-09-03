@@ -23,3 +23,8 @@ Mobile-friendly website optimized for performance.
 Responsive across desktop, tablet, and mobile.  
 Clean, accessible UI for a local business.
 
+-To-Do App (se_project_todo-app)    
+A JavaScript-based web app for managing daily tasks with a clean, interactive interface.  
+GitHub Source Code: https://github.com/E2Funny14/se_project_todo-app  
+Lets users add, edit, complete, and delete to-do items.  
+Built with vanilla JavaScript, HTML, and CSS for responsive, user-friendly task management.
